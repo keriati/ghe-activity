@@ -1,0 +1,17 @@
+{
+  "source": "/path/to/the/local/clone",
+  "remote": "origin",
+  "branch": "main",
+  "author_emails": [
+    "me@work.example"
+  ],
+  "commit_name": "Your Name",
+  "commit_email": "123+you@users.noreply.github.com",
+  "timezone": "Europe/Vienna",
+  "private_terms": [
+    "names that must never appear here"
+  ],
+  "github_host": "github.example.com",
+  "github_repository": "owner/repository",
+  "github_login": "you"
+}
